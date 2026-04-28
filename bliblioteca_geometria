@@ -1,0 +1,60 @@
+/Nomeclatura : Snake_caso
+//Giovanna
+<?php
+
+$numero2 = 0;
+$numero1 = 0;
+$operacao = "";
+$numero3 = 0;
+$numero4 = 0;
+
+while ($operacao != 9) {
+
+    echo "\nMenu";
+    echo "\n1 Area Quadrado ";
+    echo "\n2 Area Retangulo";
+    echo "\n3 Area Triangulo";
+    echo "\n4 Area Circulo";
+    echo "\n5 Area Trapezio";
+    echo "\n6 Sair \n";
+
+    $operacao = readline("Escolha um operacao: ");
+
+
+
+    switch ($operacao) {
+
+        case 1:
+            $numero3 = readline("Digite o lado do quadrado");
+            echo "\nResultado : ", ($numero3 * $numero3);
+            break;
+        case 2:
+            $numero4 = readline("Digite sua base");
+            $numero3 = readline("Digite sua altura");
+            echo "\nResultado : ", ($numero4 * $numero3);
+            break;
+
+        case 3:
+            $numero4 = readline("Digite sua base");
+            $numero3 = readline("Digite sua altura");
+            echo "\nResultado : ", ($numero4 * $numero3 / 2);
+            break;
+
+        case 4:
+            $numero3 = readline("Digite seu raio");
+            echo "\nResultado : ", (3.14 * ($numero3 * $numero3));
+            break;
+
+        case 5:
+            $numero4 = readline("Digite sua base maiiot");
+            $numero3 = readline("Digite sua bese menor");
+            $numero2 = readline("Digite sua altura");
+            echo "\nResultado : ", ($numero4 * $numero3 * $numero2);
+            break;
+
+        default:
+            echo "Erro..";
+            break;
+    }
+}
+?>
